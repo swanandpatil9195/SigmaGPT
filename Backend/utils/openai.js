@@ -2,7 +2,7 @@ import 'dotenv/config';
 
 const getOpenAIAPIResponse =  async (message) => {
 
-   // return "test reply";   // temporary
+    return "test reply";   // temporary
 
     const options = {
         method: "post",
