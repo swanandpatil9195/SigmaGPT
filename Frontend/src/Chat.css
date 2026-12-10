@@ -3,8 +3,24 @@
     max-width: 700px;
     overflow-y: scroll;
     padding: 8rem;
+    scrollbar-width: thin;
+    scrollbar-color: #555 #202020;
 
 }
+
+.chats::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chats::-webkit-scrollbar-track {
+    background: #202020;
+}
+
+.chats::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}
+
 
 .userDiv {
     display: flex;
@@ -27,4 +43,11 @@
     width: fit-content;
 }
 
-.gptMessage {}
+.hljs {
+    border-radius: 14px;
+
+}
+
+pre {
+    white-space: pre-wrap;
+}

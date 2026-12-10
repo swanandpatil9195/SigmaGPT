@@ -14,5 +14,7 @@ body {
 .app {
     background-color: #212121;
     display: flex;
+    overflow: hidden;
+    height: 100vh;
 
 }

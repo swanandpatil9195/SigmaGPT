@@ -1,6 +1,9 @@
 import 'dotenv/config';
+import { getMockResponse } from "./mockAI.js";
 
 const getOpenAIAPIResponse =  async (message) => {
+
+    return await getMockResponse(message);
 
     return "test reply";   // temporary
 
